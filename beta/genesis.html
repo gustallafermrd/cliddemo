@@ -1,63 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Génesis — CLID</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Génesis — CLID</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<nav class="nav" id="nav">
+			<a href="index.html" class="nav-logo"
+				><img src="../img/logo.png" alt="CLID Logo"
+			/></a>
+			<ul class="nav-links" id="nav-links"></ul>
+			<button class="nav-toggle" id="nav-toggle" aria-label="Menú">
+				<span></span><span></span><span></span>
+			</button>
+		</nav>
 
-  <nav class="nav" id="nav">
-    <a href="index.html" class="nav-logo"><img src="../img/logo.png" alt="CLID Logo"></a>
-    <ul class="nav-links" id="nav-links"></ul>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
-  </nav>
+		<header class="page-header">
+			<span class="page-header-ghost">Génesis</span>
+			<span class="page-header-eyebrow">Nuestra historia</span>
+			<h1>El origen<br />de la CLID</h1>
+			<div class="page-header-line"></div>
+		</header>
 
-  <header class="page-header">
-    <span class="page-header-ghost">Génesis</span>
-    <span class="page-header-eyebrow">Nuestra historia</span>
-    <h1>El origen<br>de la CLID</h1>
-    <div class="page-header-line"></div>
-  </header>
+		<!-- STORY -->
+		<section class="section reveal">
+			<div class="genesis-intro">
+				<div>
+					<span class="section-eyebrow">Febrero 2024</span>
+					<h2 class="section-title">Una visión hecha realidad</h2>
+					<p
+						style="
+							color: var(--text-muted);
+							font-size: 1.0625rem;
+							line-height: 1.85;
+							margin-top: 20px;
+						"
+					>
+						La CLID, aprobada por Consejo Universitario el 24 de Febrero del
+						2024, surge por iniciativa de dos profesoras universitarias
+						visionarias, que se propusieron crear un espacio donde las. ideas
+						valiosas, desafiantes y en manos de las personas idóneas, pudieran
+						florecer y convertirse en realidades tangibles.
+					</p>
+				</div>
+				<img src="../img/genesis.png" alt="Génesis CLID" />
+			</div>
+		</section>
 
-  <!-- STORY -->
-  <section class="section reveal">
-    <div class="genesis-intro">
-      <div>
-        <span class="section-eyebrow">Febrero 2024</span>
-        <h2 class="section-title">Una visión hecha realidad</h2>
-        <p style="color:var(--text-muted);font-size:1.0625rem;line-height:1.85;margin-top:20px;">
-          La CLID, aprobada por Consejo Universitario el 24 de Febrero del 2024, surge por iniciativa de dos profesoras
-          universitarias visionarias, que se propusieron crear un espacio donde las. ideas valiosas, desafiantes y en manos de las
-          personas idóneas, pudieran florecer y convertirse en realidades tangibles.
-        </p>
-      </div>
-      <img src="../img/genesis.png" alt="Génesis CLID">
-    </div>
-  </section>
+		<!-- FOUNDERS -->
+		<section class="section section-alt">
+			<span class="section-eyebrow reveal"
+				>Las personas detrás del proyecto</span
+			>
+			<h2 class="section-title reveal">Fundadoras</h2>
+			<div class="founders-grid stagger">
+				<div class="founder-card">
+					<img
+						src="../img/alice.jpg"
+						alt="Alice J. Araujo Lobo"
+						class="founder-img"
+					/>
+					<div class="founder-name">Profa. Alice J. Araujo Lobo</div>
+					<div class="founder-role">
+						Cofundadora y Coordinadora General de la CLID
+					</div>
+					<p class="founder-bio">
+						Impulsora de la Articulación de la CLID con el Desarrollo Local:
+						promueve la cohesión institucional y gestiona alianzas estratégicas
+						conducentes al crecimiento sostenible y fortalecimiento del
+						ecosistema local.
+					</p>
+				</div>
+				<div class="founder-card">
+					<img
+						src="../img/daniela.jpg"
+						alt="María Daniela Urriola Torres"
+						class="founder-img"
+					/>
+					<div class="founder-name">Profa. María Daniela Urriola Torres</div>
+					<div class="founder-role">
+						Cofundadora y Coordinadora Ejecutiva de la CLID
+					</div>
+					<p class="founder-bio">
+						Responsable de la Gestión de la Innovación Organizacional: dirige la
+						transformación tecnológica, coordina el diseño de soluciones
+						disruptivas y lidera la ejecución estratégica de proyectos de
+						vanguardia para el sector productivo.
+					</p>
+				</div>
+			</div>
+		</section>
 
-  <!-- FOUNDERS -->
-  <section class="section section-alt">
-    <span class="section-eyebrow reveal">Las personas detrás del proyecto</span>
-    <h2 class="section-title reveal">Fundadoras</h2>
-    <div class="founders-grid stagger">
-      <div class="founder-card">
-        <img src="../img/alice.jpg" alt="Alice J. Araujo Lobo" class="founder-img">
-        <div class="founder-name">Alice J. Araujo Lobo</div>
-        <div class="founder-role">Cofundadora · Coordinadora General</div>
-        <p class="founder-bio">Promueve la cohesión institucional y gestiona la dinámica de la CLID. Impulsa el desarrollo sostenible y el fortalecimiento del ecosistema local, con articulaciones estratégicas que incrementen la pertinencia universitaria.</p>
-      </div>
-      <div class="founder-card">
-        <img src="../img/daniela.jpg" alt="María Daniela Urriola Torres" class="founder-img">
-        <div class="founder-name">María Daniela Urriola Torres</div>
-        <div class="founder-role">Cofundadora · Coordinadora Ejecutiva</div>
-        <p class="founder-bio">Responsable de la Gestión de la Innovación Organizacional. Dirige la transformación tecnológica, coordina el diseño de soluciones disruptivas y lidera la ejecución estratégica de proyectos de vanguardia para el sector productivo.</p>
-      </div>
-    </div>
-  </section>
+		<!-- QUOTE -->
+		<section class="section reveal">
+			<blockquote class="genesis-quote">
+				“Esta sinergia entre el <strong>Desarrollo Local</strong> y la
+				<strong>Gestión de la Innovación</strong> hace que la CLID transforme
+				ideas disruptivas, en realidades que impacten directamente en el
+				progreso de la sociedad”
+			</blockquote>
+		</section>
 
-  <footer class="site-footer" id="site-footer"></footer>
-  <script src="script.js"></script>
-</body>
+		<footer class="site-footer" id="site-footer"></footer>
+		<script src="script.js"></script>
+	</body>
 </html>

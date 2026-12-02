@@ -1,68 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Innov@ula — CLID</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Innov@ula — CLID</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<nav class="nav" id="nav">
+			<a href="index.html" class="nav-logo"
+				><img src="../img/logo.png" alt="CLID Logo"
+			/></a>
+			<ul class="nav-links" id="nav-links"></ul>
+			<button class="nav-toggle" id="nav-toggle" aria-label="Menú">
+				<span></span><span></span><span></span>
+			</button>
+		</nav>
 
-  <nav class="nav" id="nav">
-    <a href="index.html" class="nav-logo"><img src="../img/logo.png" alt="CLID Logo"></a>
-    <ul class="nav-links" id="nav-links"></ul>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
-  </nav>
+		<header class="page-header">
+			<span class="page-header-ghost">Innov@ula</span>
+			<span class="page-header-eyebrow">Nuestra sede</span>
+			<h1>Innov@ula</h1>
+			<div class="page-header-line"></div>
+		</header>
 
-  <header class="page-header">
-    <span class="page-header-ghost">Innov@ula</span>
-    <span class="page-header-eyebrow">Nuestra sede</span>
-    <h1>Innov@ula</h1>
-    <div class="page-header-line"></div>
-  </header>
+		<!-- INTRO -->
+		<section class="section reveal">
+			<div class="about">
+				<div class="about-text">
+					<h2 class="section-title">Un espacio diseñado para crear</h2>
+					<p
+						style="
+							color: var(--text-muted);
+							font-size: 1.0625rem;
+							line-height: 1.85;
+							margin-top: 20px;
+						"
+					>
+						Innovaula es nuestra novedosa sede física ubicada en la FACES-ULA,
+						un espacio amplio conformado por tres áreas diferenciadas por sus
+						colores y dedicadas a la
+						<strong style="color: var(--blue)">investigación</strong>, la
+						<strong style="color: #f08a50">innovación</strong> y la
+						<strong style="color: #3db88a">producción</strong>, para facilitar
+						la socialización del saber, la interacción, el trabajo en equipo y
+						el aprender haciendo.
+					</p>
+				</div>
+				<div class="about-img-wrap">
+					<img src="../img/neuri.png" alt="Neuri — mascota CLID" />
+				</div>
+			</div>
+		</section>
 
-  <!-- INTRO -->
-  <section class="section reveal">
-    <div class="about">
-      <div class="about-text">
-        <h2 class="section-title">Un espacio diseñado para crear</h2>
-        <p style="color:var(--text-muted);font-size:1.0625rem;line-height:1.85;margin-top:20px;">
-          Innovaula es nuestra novedosa sede física ubicada en la FACES-ULA, un espacio amplio conformado por tres áreas diferenciadas por sus colores y dedicadas a la
-          <strong style="color:#a07ee8;">investigación</strong>,
-          la <strong style="color:#f08a50;">innovación</strong> y la
-          <strong style="color:#3db88a;">producción</strong>, para facilitar la socialización del saber, la interacción, el trabajo en equipo y el aprender haciendo.
-        </p>
-      </div>
-      <div class="about-img-wrap">
-        <img src="../img/neuri.png" alt="Neuri — mascota CLID">
-      </div>
-    </div>
-  </section>
+		<!-- ZONES -->
+		<section class="section section-alt">
+			<span class="section-eyebrow reveal">Las tres zonas</span>
+			<h2 class="section-title reveal">Funciones</h2>
+			<div class="zones-grid stagger">
+				<div class="zone-card z-purple">
+					<div class="zone-dot"></div>
+					<div class="zone-title">
+						Articulación e investigación colocar el azul de la ULA
+					</div>
+					<p class="zone-desc">
+						Exploración, interacción y articulación. Actividades
+						administrativas, atención al público y discusiones de proyectos en
+						un entorno colaborativo diseñado para el pensamiento profundo.
+					</p>
+				</div>
+				<div class="zone-card z-orange">
+					<div class="zone-dot"></div>
+					<div class="zone-title">Producción</div>
+					<p class="zone-desc">
+						Diseño, experimentación, creación y desarrollo. Diseño de
+						prototipos, experimentación, ensayos y desarrollo de productos y
+						servicios comercializables.
+					</p>
+				</div>
+				<div class="zone-card z-green">
+					<div class="zone-dot"></div>
+					<div class="zone-title">Enseñanza y difusiones</div>
+					<p class="zone-desc">
+						Presentación y difusión. Entrega de resultados de proyectos,
+						actividades de difusión como elaboración de posters, entrevistas y
+						charlas para compartir el conocimiento.
+					</p>
+				</div>
+			</div>
+		</section>
 
-  <!-- ZONES -->
-  <section class="section section-alt">
-    <span class="section-eyebrow reveal">Las tres zonas</span>
-    <h2 class="section-title reveal">Áreas de trabajo</h2>
-    <div class="zones-grid stagger">
-      <div class="zone-card z-purple">
-        <div class="zone-dot"></div>
-        <div class="zone-title">Investigación</div>
-        <p class="zone-desc">Exploración, interacción y articulación. Actividades administrativas, atención al público y discusiones de proyectos en un entorno colaborativo diseñado para el pensamiento profundo.</p>
-      </div>
-      <div class="zone-card z-orange">
-        <div class="zone-dot"></div>
-        <div class="zone-title">Innovación</div>
-        <p class="zone-desc">Diseño, experimentación, creación y desarrollo. Diseño de prototipos, experimentación, ensayos y desarrollo de productos y servicios comercializables.</p>
-      </div>
-      <div class="zone-card z-green">
-        <div class="zone-dot"></div>
-        <div class="zone-title">Producción</div>
-        <p class="zone-desc">Presentación y difusión. Entrega de resultados de proyectos, actividades de difusión como elaboración de posters, entrevistas y charlas para compartir el conocimiento.</p>
-      </div>
-    </div>
-  </section>
-
-  <footer class="site-footer" id="site-footer"></footer>
-  <script src="script.js"></script>
-</body>
+		<footer class="site-footer" id="site-footer"></footer>
+		<script src="script.js"></script>
+	</body>
 </html>
