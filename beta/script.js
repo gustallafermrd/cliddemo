@@ -5,8 +5,8 @@ document.addEventListener("DOMContentLoaded", () => {
 	const navPages = [
 		{ href: "index.html", label: "Inicio" },
 		{ href: "laclid.html", label: "Definición" },
-		{ href: "proposito.html", label: "Propósito" },
-		{ href: "servicios.html", label: "Nuestros Servicios" },
+		{ href: "funciones.html", label: "Funciones" }, // eliminar y colocar funciones aqui, que me las mando la viej ahorita
+		{ href: "servicios.html", label: "Servicios" },
 		{ href: "genesis.html", label: "Génesis" },
 		{ href: "innovaula.html", label: "Innov@ula" },
 		{ href: "eventos.html", label: "Eventos" },
@@ -80,12 +80,16 @@ document.addEventListener("DOMContentLoaded", () => {
 	const footer = document.getElementById("site-footer");
 	if (footer) {
 		footer.innerHTML = `
-      <div class="footer-top">
-        <div>
-          <span class="footer-logo-text"><img src="../img/logo.png" /></span>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logos">
+            <div class="footer-logo footer-logo--clid"><img src="../img/logo-footer.png" alt="CLID" /></div>
+            <div class="footer-logo footer-logo--ula"><img src="../img/logo-ula.png" alt="Universidad de Los Andes" /></div>
+            <div class="footer-logo footer-logo--ciencias"><img src="../img/logo-ciencias.png" alt="Facultad de Ciencias Económicas y Sociales" /></div>
+          </div>
           <p class="footer-tagline">Unidad adscrita a la Facultad de Ciencias Económicas y Sociales de la Universidad de Los Andes.</p>
         </div>
-        <div>
+        <div class="footer-cta">
           <span class="footer-cta-eyebrow">¿En qué podemos ayudarte?</span>
           <div class="footer-cta-list">
             <a href="contacto.html" class="footer-cta-link">

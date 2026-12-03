@@ -774,9 +774,10 @@ img { display: block; max-width: 100%; }
 }
 
 .founder-img {
-  width: 200px; height: 200px;
+  width: 230px; height: 230px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center top;
   border: 2px solid var(--gold);
   margin-bottom: 32px;
 }
@@ -801,7 +802,7 @@ img { display: block; max-width: 100%; }
 
 .founder-bio {
   color: var(--text-muted);
-  font-size: 0.9375rem;
+  font-size: calc(0.9375rem + 2px);
   line-height: 1.75;
 }
 
@@ -810,10 +811,14 @@ img { display: block; max-width: 100%; }
   margin: 0 auto;
   text-align: center;
   font-family: var(--ff-d);
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-size: clamp(1.3rem, 2.5vw, 1.9rem);
   font-weight: 600;
   line-height: 1.4;
   color: var(--text);
+}
+
+.genesis-quote-section {
+  padding-top: 8px;
 }
 
 @media (max-width: 768px) { .founders-grid { grid-template-columns: 1fr; } }
@@ -1248,30 +1253,69 @@ img { display: block; max-width: 100%; }
   padding: 80px var(--pad-x) 40px;
 }
 
-.footer-top {
+.footer-main {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  padding-bottom: 60px;
+  gap: 64px;
+  align-items: start;
+  padding-bottom: 48px;
+  margin-bottom: 32px;
   border-bottom: 1px solid var(--border);
-  margin-bottom: 40px;
 }
 
-.footer-logo-text {
-  font-family: var(--ff-d);
-  font-size: 3.5rem;
-  font-weight: 700;
-  color: var(--text);
-  display: block;
-  line-height: 1;
-  margin-bottom: 18px;
+.footer-logos {
+  width: 80%;
+  margin: 0 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "clid ula"
+    "clid ciencias";
+  align-items: center;
+  justify-items: center;
+  gap: 24px 32px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.footer-logo--clid {
+  grid-area: clid;
+  align-self: stretch;
+  align-items: stretch;
+}
+.footer-logo--ula { grid-area: ula; }
+.footer-logo--ciencias { grid-area: ciencias; }
+
+.footer-logo img {
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.3s var(--ease);
+}
+
+.footer-logo--clid img {
+  height: 100%;
+  width: auto;
+  max-height: none;
+}
+.footer-logo--ula img { max-height: 70px; }
+.footer-logo--ciencias img { max-height: 60px; }
+
+.footer-logo:hover img {
+  transform: scale(1.04);
 }
 
 .footer-tagline {
   color: var(--text-muted);
   font-size: 0.9375rem;
   line-height: 1.75;
-  max-width: 380px;
+  max-width: 520px;
+  margin: 0;
+  text-align: left;
 }
 
 .footer-cta-eyebrow {
@@ -1326,12 +1370,30 @@ img { display: block; max-width: 100%; }
   gap: 12px;
 }
 
-.footer-copy, .footer-uni {
+.footer-copy {
   font-size: 0.8rem;
-  color: var(--text-subtle);
+  color: #000;
 }
 
-@media (max-width: 768px) { .footer-top { grid-template-columns: 1fr; gap: 48px; } }
+.footer-uni {
+  font-size: 0.8rem;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .footer-main { grid-template-columns: 1fr; gap: 40px; }
+  .footer-logos {
+    width: 80%;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "clid"
+      "ula"
+      "ciencias";
+    gap: 32px;
+  }
+  .footer-logo--clid { align-self: auto; align-items: center; }
+  .footer-logo--clid img { height: auto; max-height: 200px; }
+}
 
 /* ================================================
    SCROLL REVEAL

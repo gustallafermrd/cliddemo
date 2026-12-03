@@ -1,51 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Funciones — CLID</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Funciones — CLID</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<nav class="nav" id="nav">
+			<a href="index.html" class="nav-logo"
+				><img src="../img/logo.png" alt="CLID Logo"
+			/></a>
+			<ul class="nav-links" id="nav-links"></ul>
+			<button class="nav-toggle" id="nav-toggle" aria-label="Menú">
+				<span></span><span></span><span></span>
+			</button>
+		</nav>
 
-  <nav class="nav" id="nav">
-    <a href="index.html" class="nav-logo"><img src="../img/logo.png" alt="CLID Logo"></a>
-    <ul class="nav-links" id="nav-links"></ul>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
-  </nav>
+		<header class="page-header">
+			<span class="page-header-ghost">Funciones</span>
+			<span class="page-header-eyebrow">Cómo trabajamos</span>
+			<h1>Nuestras<br />Funciones</h1>
+			<div class="page-header-line"></div>
+		</header>
 
-  <header class="page-header">
-    <span class="page-header-ghost">Funciones</span>
-    <span class="page-header-eyebrow">Cómo trabajamos</span>
-    <h1>Nuestras<br>Funciones</h1>
-    <div class="page-header-line"></div>
-  </header>
+		<section class="section reveal">
+			<div class="cards-grid stagger">
+				<div class="card-item">
+					<div class="card-icon">🔬</div>
+					<h3>Articulación &amp; Investigación</h3>
+					<p>
+						Seleccionar del ecosistema local los temas de mayor interés para la
+						universidad en su articulación con el sector productivo, a través de
+						los cuales se estimule la creatividad, la innovación y el
+						mejoramiento organizacional, conducentes a la obtención de proyectos
+						comercializables o recursos para el autofinanciamiento de la
+						cátedra.
+					</p>
+				</div>
+				<div class="card-item">
+					<div class="card-icon">⚛️</div>
+					<h3>Producción</h3>
+					<p>
+						Participar activamente en la co-creación bien sea de un prototipo,
+						producto semi-terminado, o de un producto terminado, así como en la
+						prestación de servicios especializados como: la asesoría,
+						consultoría o el acompañamiento a un aliado en la solución de una
+						necesidad y así obtener recursos financieros.
+					</p>
+				</div>
+				<div class="card-item">
+					<div class="card-icon">🧠</div>
+					<h3>Enseñanza y Difusión</h3>
+					<p>
+						Llevar a cabo actividades de formación y/o capacitación, tales como:
+						seminarios, cursos, talleres, foros, conferencias, webinars, entre
+						otros, orientados al aprendizaje experiencial sobre: gestión del
+						conocimiento, innovación y desarrollo local, y con ello difundir el
+						conocimiento generado dentro de la CLID.
+					</p>
+				</div>
+			</div>
+		</section>
 
-  <section class="section reveal">
-    <div class="cards-grid stagger">
-      <div class="card-item">
-        <div class="card-icon">🔬</div>
-        <h3>Articulación &amp; Investigación</h3>
-        <p>Realizamos actividades dirigidas a establecer contratos con los sectores público y privado para, conjuntamente, desarrollar soluciones innovadoras a sus problemas, o emprender investigaciones que beneficien a la sociedad en general.</p>
-      </div>
-      <div class="card-item">
-        <div class="card-icon">⚛️</div>
-        <h3>Producción</h3>
-        <ul>
-          <li>Con los profesionales más experimentados de la ULA gestionamos las etapas para el desarrollo de:</li>
-          <li><strong>BIENES:</strong> prototipos, simulaciones, experimentos, ensayos</li>
-          <li><strong>SERVICIOS:</strong> auditorías, proyectos, asesorías, consultoría, modelos de negocio</li>
-        </ul>
-      </div>
-      <div class="card-item">
-        <div class="card-icon">🧠</div>
-        <h3>Difusión y Enseñanza</h3>
-        <p>Socializamos el conocimiento generado en la CLID a través del modelo de enseñanza-aprendizaje, basado en el aprender haciendo y la experimentación creativa, difundido por medio de: conferencias, talleres, cursos, exposiciones, presentaciones, ferias y más.</p>
-      </div>
-    </div>
-  </section>
-
-  <footer class="site-footer" id="site-footer"></footer>
-  <script src="script.js"></script>
-</body>
+		<footer class="site-footer" id="site-footer"></footer>
+		<script src="script.js"></script>
+	</body>
 </html>
