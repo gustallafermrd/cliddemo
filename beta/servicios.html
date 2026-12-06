@@ -1,50 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Servicios — CLID</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Servicios — CLID</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<nav class="nav" id="nav">
+			<a href="index.html" class="nav-logo"
+				><img src="../img/logo.png" alt="CLID Logo"
+			/></a>
+			<ul class="nav-links" id="nav-links"></ul>
+			<button class="nav-toggle" id="nav-toggle" aria-label="Menú">
+				<span></span><span></span><span></span>
+			</button>
+		</nav>
 
-  <nav class="nav" id="nav">
-    <a href="index.html" class="nav-logo"><img src="../img/logo.png" alt="CLID Logo"></a>
-    <ul class="nav-links" id="nav-links"></ul>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
-  </nav>
+		<header class="page-header">
+			<span class="page-header-ghost">Servicios</span>
+			<span class="page-header-eyebrow">Lo que ofrecemos</span>
+			<h1>Nuestros<br />Servicios</h1>
+			<div class="page-header-line"></div>
+		</header>
 
-  <header class="page-header">
-    <span class="page-header-ghost">Servicios</span>
-    <span class="page-header-eyebrow">Lo que ofrecemos</span>
-    <h1>Nuestros<br>Servicios</h1>
-    <div class="page-header-line"></div>
-  </header>
+		<section class="section reveal">
+			<div class="cards-grid stagger">
+				<div class="card-item srv-card-1">
+					<img
+						src="../img/servicios/1.png"
+						alt="Consultoría en Innovación y Desarrollo"
+						class="card-photo"
+					/>
+					<h3>Co-gestión</h3>
+					<p>
+						Llevamos a cabo aquellos servicios (investigaciones, mejoras de
+						procesos, entre otros) que tu organización no es capaz de realizar
+						biensea por falta de talento humano, tiempo e infraestructura.
+					</p>
+					<a href="contacto.html" class="btn btn-primary card-cta"
+						>Solicitar Servicios</a
+					>
+				</div>
+				<div class="card-item srv-card-2">
+					<img
+						src="../img/servicios/2.png"
+						alt="Capacitación In-Company"
+						class="card-photo"
+					/>
+					<h3>Crecimiento Profesional</h3>
+					<p>
+						Proporcionamos la capacitación estratégica para que tu equipo
+						convierta la innovación como la herramienta sin la cual no puede
+						ascender en la organización.
+					</p>
+					<a href="contacto.html" class="btn btn-primary card-cta"
+						>Solicitar Diseño de Programas</a
+					>
+				</div>
+				<div class="card-item srv-card-3">
+					<img
+						src="../img/servicios/3.png"
+						alt="Articulación Productiva"
+						class="card-photo"
+					/>
+					<h3>Integración a redes</h3>
+					<p>
+						Corformamos redes con organizaciones que deseen escalar a niveles
+						superiores para ayudarlos a actualizar su estructura, procesos y
+						talentos humanos.
+					</p>
+					<a href="contacto.html" class="btn btn-primary card-cta"
+						>Integrar a red</a
+					>
+				</div>
+			</div>
+		</section>
 
-  <section class="section reveal">
-    <div class="cards-grid stagger">
-      <div class="card-item srv-card-1">
-        <img src="../img/servicios/1.png" alt="Consultoría en Innovación y Desarrollo" class="card-photo">
-        <h3>Consultoría en Innovación y Desarrollo</h3>
-        <p>Diseño de estrategias disruptivas y transformación de procesos organizacionales. Ayudamos a empresas e instituciones a evolucionar hacia modelos más competitivos y vanguardistas. Hacemos más productivo el conocimiento.</p>
-        <a href="contacto.html" class="btn btn-primary card-cta">Solicitar Consultoría</a>
-      </div>
-      <div class="card-item srv-card-2">
-        <img src="../img/servicios/2.png" alt="Capacitación In-Company" class="card-photo">
-        <h3>Capacitación In-Company</h3>
-        <p>Programas de formación técnica y estratégica diseñados a medida de las necesidades de su equipo. Llevamos el conocimiento de la universidad directamente a las instalaciones de tu organización.</p>
-        <a href="contacto.html" class="btn btn-primary card-cta">Solicitar Diseño de Programas</a>
-      </div>
-      <div class="card-item srv-card-3">
-        <img src="../img/servicios/3.png" alt="Articulación Productiva" class="card-photo">
-        <h3>Articulación Productiva</h3>
-        <p>Gestión de proyectos de co-producción entre la CLID y los sectores público y privado para el desarrollo de nuevos bienes, servicios y soluciones innovadoras.</p>
-        <a href="contacto.html" class="btn btn-primary card-cta">Iniciar Alianza</a>
-      </div>
-    </div>
-  </section>
-
-  <!--
+		<!--
   <section class="section section-alt reveal" style="text-align:center;">
     <span class="section-eyebrow" style="display:block;">¿Interesado?</span>
     <h2 class="section-title" style="margin:0 auto 32px;max-width:560px;">Cuéntanos sobre tu proyecto</h2>
@@ -52,7 +85,7 @@
   </section>
   -->
 
-  <footer class="site-footer" id="site-footer"></footer>
-  <script src="script.js"></script>
-</body>
+		<footer class="site-footer" id="site-footer"></footer>
+		<script src="script.js"></script>
+	</body>
 </html>
