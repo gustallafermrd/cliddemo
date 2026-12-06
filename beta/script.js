@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		{ href: "servicios.html", label: "Servicios" },
 		{ href: "genesis.html", label: "Génesis" },
 		{ href: "innovaula.html", label: "Innov@ula" },
-		{ href: "eventos.html", label: "Eventos" },
+		{ href: "eventos.html", label: "Eventos" }, // posiblemente lo cambiemos a Noticias
 		{ href: "galeria.html", label: "Galería" },
 		{ href: "contacto.html", label: "Contacto" },
 	];
@@ -87,7 +87,6 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="footer-logo footer-logo--ula"><img src="../img/logo-ula.png" alt="Universidad de Los Andes" /></div>
             <div class="footer-logo footer-logo--ciencias"><img src="../img/logo-ciencias.png" alt="Facultad de Ciencias Económicas y Sociales" /></div>
           </div>
-          <p class="footer-tagline">Unidad adscrita a la Facultad de Ciencias Económicas y Sociales de la Universidad de Los Andes.</p>
         </div>
         <div class="footer-cta">
           <span class="footer-cta-eyebrow">¿En qué podemos ayudarte?</span>
@@ -113,7 +112,6 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
       <div class="footer-bottom">
         <span class="footer-copy">2026 CLID-ULA. Modelo operativo y académico registrado bajo derecho de autoría compartida por sus fundadoras. Todos los derechos reservados.</span>
-        <span class="footer-uni">Universidad de Los Andes — FACES, Núcleo Liria</span>
       </div>
     `;
 	}

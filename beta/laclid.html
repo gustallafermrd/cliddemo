@@ -1,98 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>La CLID — Definición y Objetivos</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>La CLID — Definición y Objetivos</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<nav class="nav" id="nav">
+			<a href="index.html" class="nav-logo"
+				><img src="../img/logo.png" alt="CLID Logo"
+			/></a>
+			<ul class="nav-links" id="nav-links"></ul>
+			<button class="nav-toggle" id="nav-toggle" aria-label="Menú">
+				<span></span><span></span><span></span>
+			</button>
+		</nav>
 
-  <nav class="nav" id="nav">
-    <a href="index.html" class="nav-logo"><img src="../img/logo.png" alt="CLID Logo"></a>
-    <ul class="nav-links" id="nav-links"></ul>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
-  </nav>
+		<header class="page-header">
+			<span class="page-header-ghost">CLID</span>
+			<span class="page-header-eyebrow">Definición</span>
+			<h1>¿Qué es<br />la CLID?</h1>
+			<div class="page-header-line"></div>
+		</header>
 
-  <header class="page-header">
-    <span class="page-header-ghost">CLID</span>
-    <span class="page-header-eyebrow">Definición</span>
-    <h1>¿Qué es<br>la CLID?</h1>
-    <div class="page-header-line"></div>
-  </header>
+		<!-- DEFINITION -->
+		<section class="section reveal">
+			<div class="about">
+				<div class="about-text">
+					<p
+						style="
+							font-family: var(--ff-d);
+							font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+							font-weight: 400;
+							font-style: italic;
+							line-height: 1.5;
+							color: var(--text);
+							border-left: 3px solid var(--gold);
+							padding-left: 32px;
+						"
+					>
+						Unidad dinámica, multidisciplinaria e intercultural de articulación
+						entre la universidad y el sector productivo (adscrita a FACES-ULA),
+						orientada a la coproducción de bienes y servicios novedosos con alto
+						grado de conocimiento, en procura del escalamiento en lo económico,
+						social, ético y organizacional, a favor del bienestar de la
+						ciudadanía.
+					</p>
+				</div>
+				<div class="about-img-wrap">
+					<img src="../img/neuronas.jpg" alt="CLID" />
+				</div>
+			</div>
+		</section>
 
-  <!-- DEFINITION -->
-  <section class="section reveal">
-    <div class="about">
-      <div class="about-text">
-        <p style="font-family:var(--ff-d);font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:400;font-style:italic;line-height:1.5;color:var(--text);border-left:3px solid var(--gold);padding-left:32px;">
-          Unidad dinámica, multidisciplinaria e intercultural de articulación entre la universidad y el sector productivo, orientada a la coproducción de bienes y servicios novedosos con alto grado de conocimiento, en procura del escalamiento en lo económico, social, ético y organizacional, a favor del bienestar de la ciudadanía.
-        </p>
-        
-      </div>
-      <div class="about-img-wrap">
-        <img src="../img/neuronas.jpg" alt="CLID">
-      </div>
-    </div>
-  </section>
+		<!-- OBJECTIVES -->
+		<section class="section section-alt">
+			<span class="section-eyebrow reveal">Lo que nos proponemos</span>
+			<h2 class="section-title reveal">Nuestros Objetivos</h2>
+			<div class="obj-grid stagger">
+				<div class="obj-item">
+					<span class="obj-verb">Coadyudar</span>
+					<p class="obj-desc">al desarrollo del país</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Fomentar</span>
+					<p class="obj-desc">una cultura innovadora en el territorio</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Desarrollar</span>
+					<p class="obj-desc">proyectos de innovación sostenible</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Co-crear</span>
+					<p class="obj-desc">escenarios futuribles</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Estimular</span>
+					<p class="obj-desc">la creatividad desde FACES</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Elevar</span>
+					<p class="obj-desc">la productividad organizacional</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Tejer</span>
+					<p class="obj-desc">una red de constructores del desarrollo</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Fortalecer</span>
+					<p class="obj-desc">el aprendizaje compartido</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Mejorar</span>
+					<p class="obj-desc">las cadenas de valor</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Desarrollar</span>
+					<p class="obj-desc">el territorio con estrategias vanguardistas</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Inspirar</span>
+					<p class="obj-desc">a la comunidad universitaria</p>
+				</div>
+				<div class="obj-item">
+					<span class="obj-verb">Transformar</span>
+					<p class="obj-desc">
+						el modelo de educación tradicional universitaria
+					</p>
+				</div>
+			</div>
+		</section>
 
-  <!-- OBJECTIVES -->
-  <section class="section section-alt">
-    <span class="section-eyebrow reveal">Lo que nos proponemos</span>
-    <h2 class="section-title reveal">Nuestros Objetivos</h2>
-    <div class="obj-grid stagger">
-      <div class="obj-item">
-        <span class="obj-verb">Coadyudar</span>
-        <p class="obj-desc">al desarrollo del país</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Fomentar</span>
-        <p class="obj-desc">una cultura innovadora en el territorio</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Desarrollar</span>
-        <p class="obj-desc">proyectos de innovación sostenible</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Co-crear</span>
-        <p class="obj-desc">escenarios futuribles</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Estimular</span>
-        <p class="obj-desc">la creatividad desde FACES</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Elevar</span>
-        <p class="obj-desc">la productividad organizacional</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Tejer</span>
-        <p class="obj-desc">una red de constructores del desarrollo</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Fortalecer</span>
-        <p class="obj-desc">el aprendizaje compartido</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Mejorar</span>
-        <p class="obj-desc">las cadenas de valor</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Desarrollar</span>
-        <p class="obj-desc">el territorio con estrategias vanguardistas</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Inspirar</span>
-        <p class="obj-desc">a la comunidad universitaria</p>
-      </div>
-      <div class="obj-item">
-        <span class="obj-verb">Transformar</span>
-        <p class="obj-desc">el modelo de educación tradicional universitaria</p>
-      </div>
-    </div>
-  </section>
-
-  <footer class="site-footer" id="site-footer"></footer>
-  <script src="script.js"></script>
-</body>
+		<footer class="site-footer" id="site-footer"></footer>
+		<script src="script.js"></script>
+	</body>
 </html>
