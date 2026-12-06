@@ -81,13 +81,12 @@ document.addEventListener("DOMContentLoaded", () => {
 	if (footer) {
 		footer.innerHTML = `
       <div class="footer-main">
-        <div class="footer-brand">
-          <div class="footer-logos">
-            <div class="footer-logo footer-logo--clid"><img src="../img/logo-footer.png" alt="CLID" /></div>
-            <div class="footer-logo footer-logo--ula"><img src="../img/logo-ula.png" alt="Universidad de Los Andes" /></div>
-            <div class="footer-logo footer-logo--ciencias"><img src="../img/logo-ciencias.png" alt="Facultad de Ciencias Económicas y Sociales" /></div>
-          </div>
+        <div class="footer-logos">
+          <div class="footer-logo"><img src="../img/logo.png" alt="CLID" /></div>
+          <div class="footer-logo"><img src="../img/logo-ciencias.png" alt="Facultad de Ciencias Económicas y Sociales" /></div>
+          <div class="footer-logo"><img src="../img/logo-ula.png" alt="Universidad de Los Andes" /></div>
         </div>
+        <!--
         <div class="footer-cta">
           <span class="footer-cta-eyebrow">¿En qué podemos ayudarte?</span>
           <div class="footer-cta-list">
@@ -109,6 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </a>
           </div>
         </div>
+        -->
       </div>
       <div class="footer-bottom">
         <span class="footer-copy">2026 CLID-ULA. Modelo operativo y académico registrado bajo derecho de autoría compartida por sus fundadoras. Todos los derechos reservados.</span>

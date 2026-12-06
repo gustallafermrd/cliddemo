@@ -1585,26 +1585,18 @@ img {
 }
 
 .footer-main {
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	gap: 64px;
-	align-items: start;
 	padding-bottom: 48px;
 	margin-bottom: 32px;
 	border-bottom: 1px solid var(--border);
 }
 
 .footer-logos {
-	width: 80%;
-	margin: 0 0 32px;
+	width: 100%;
 	display: grid;
-	grid-template-columns: 1fr 1fr;
-	grid-template-areas:
-		"clid ula"
-		"clid ciencias";
+	grid-template-columns: repeat(3, 1fr);
 	align-items: center;
 	justify-items: center;
-	gap: 24px 32px;
+	gap: 48px;
 }
 
 .footer-logo {
@@ -1614,34 +1606,11 @@ img {
 	width: 100%;
 }
 
-.footer-logo--clid {
-	grid-area: clid;
-	align-self: stretch;
-	align-items: stretch;
-}
-.footer-logo--ula {
-	grid-area: ula;
-}
-.footer-logo--ciencias {
-	grid-area: ciencias;
-}
-
 .footer-logo img {
 	max-width: 100%;
+	max-height: 80px;
 	object-fit: contain;
 	transition: transform 0.3s var(--ease);
-}
-
-.footer-logo--clid img {
-	height: 100%;
-	width: auto;
-	max-height: none;
-}
-.footer-logo--ula img {
-	max-height: 70px;
-}
-.footer-logo--ciencias img {
-	max-height: 60px;
 }
 
 .footer-logo:hover img {
@@ -1733,26 +1702,9 @@ img {
 }
 
 @media (max-width: 768px) {
-	.footer-main {
-		grid-template-columns: 1fr;
-		gap: 40px;
-	}
 	.footer-logos {
-		width: 80%;
 		grid-template-columns: 1fr;
-		grid-template-areas:
-			"clid"
-			"ula"
-			"ciencias";
 		gap: 32px;
-	}
-	.footer-logo--clid {
-		align-self: auto;
-		align-items: center;
-	}
-	.footer-logo--clid img {
-		height: auto;
-		max-height: 200px;
 	}
 }
 
